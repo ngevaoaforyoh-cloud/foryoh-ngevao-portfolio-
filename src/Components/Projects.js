@@ -17,6 +17,18 @@ const items = [
     description: 'Practised problem-solving and core programming concepts by completing exercises and building small tools in Java.'
   },
   {
+    title: 'Palash & Med Shop',
+    type: 'E-commerce web application',
+    description: 'A web-based commerce project developed with a focus on product browsing, customer orders and administration. The project has involved React, JavaScript, Cloudflare D1 and web application workflows.'
+  },
+  {
+    title: 'Palash Pizza',
+    type: 'OIBSIP internship project',
+    description: 'A full-stack pizza ordering and delivery application built as part of the Oasis Infobyte Student Internship Program (OIBSIP). It includes a responsive customer storefront, pizza customization, product browsing, search and category filtering, favourites, shopping cart, checkout, customer accounts and saved addresses, order history and tracking, plus an admin dashboard for orders and inventory. Checkout supports cash on delivery and simulated online payment. Order creation and stock reservation are handled together, with request-key protection to reduce duplicate orders.',
+    technologies: ['MongoDB', 'MongoDB Atlas', 'Mongoose', 'Express.js', 'React', 'Node.js', 'Vite', 'Tailwind CSS', 'React Router', 'Axios', 'JWT', 'bcryptjs', 'Nodemailer', 'Brevo', 'node-cron', 'Git', 'GitHub', 'Render'],
+    engineering: ['REST API development', 'Authentication and authorization', 'Email verification and password-reset flows', 'MongoDB transactions', 'Stock reservation', 'Duplicate-request protection', 'Automated testing', 'Production builds and deployment']
+  },
+  {
     title: 'Research & Technical Documentation',
     type: 'Academic and practical work',
     description: 'Reviewed software development models, maintained structured records and managed technical files with attention to accuracy.'
@@ -26,13 +38,15 @@ const items = [
 const Projects = () => (
   <main className="projectsPage">
     <h1 className="projectHeading">Academic &amp; Practical <b>Work</b></h1>
-    <p className="projectsIntro">Academic &amp; Practical Coding Projects · Njala University &amp; GTI Labs · 2023–Present<br/>Selected areas of work described in my CV. These entries reflect learning activities and are not presented as commercial deployments.</p>
+    <p className="projectsIntro">Academic &amp; Practical Coding Projects · Njala University &amp; GTI Labs · 2023–Present<br/>A selection of academic, personal and internship projects. Project descriptions reflect the work and learning areas undertaken; they are not claims of commercial deployment.</p>
     <div className="project">
       {items.map(item => (
         <article className="projectBox projectTextCard" key={item.title}>
           <span className="projectType">{item.type}</span>
           <h2>{item.title}</h2>
           <p>{item.description}</p>
+          {item.technologies && <><h3 className="projectSubheading">Technologies used</h3><div className="skillTags projectTags">{item.technologies.map(tech => <span key={tech}>{tech}</span>)}</div></>}
+          {item.engineering && <><h3 className="projectSubheading">Engineering work</h3><div className="skillTags projectTags">{item.engineering.map(skill => <span key={skill}>{skill}</span>)}</div></>}
         </article>
       ))}
     </div>

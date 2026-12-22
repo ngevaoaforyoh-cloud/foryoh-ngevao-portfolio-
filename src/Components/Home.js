@@ -22,8 +22,8 @@ const Home = () => (
     <section className="AboutPage homeIntro">
       <div className="AboutText">
         <h2 className="AboutTextHeading">A little <b>about me</b></h2>
-        <p>I am a Year Two Computer Science student at Njala University with a GPA of 4.49/5.00. I also hold a Certificate in Information and Communication Technology from Government Technical Institute, Kailahun, where I received recognition for top academic performance.</p>
-        <p>My experience includes academic coding exercises in Python and Java, responsive webpage development with HTML and CSS, technical documentation, community advocacy volunteering and student leadership.</p>
+        <p>I am a Year Two Computer Science student at Njala University with a GPA of 4.39/5.00. I also hold a Certificate in Information and Communication Technology from Government Technical Institute, Kailahun, where I received recognition for top academic performance. My additional learning includes ICT training, digital skills, youth advocacy and participation in educational programmes.</p>
+        <p>My experience includes academic coding exercises in Python and Java, responsive webpage development, and full-stack application development. Through my Palash Pizza internship project, I have worked with the MERN stack, REST APIs, database transactions, authentication, email workflows, testing and deployment. I also have experience in technical documentation, community advocacy volunteering and student leadership.</p>
       </div>
     </section>
   </main>

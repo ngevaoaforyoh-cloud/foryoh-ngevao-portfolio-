@@ -16,7 +16,7 @@ A React portfolio website presenting the education, skills, practical experience
 Run `npm run build` to create an optimized production build in the `build` directory.
 
 ## CV
-The current two-page CV is stored at `public/Ngevao-Foryoh-CV.pdf` and is displayed on the CV page with a download option.
+The updated CV is stored at `public/Ngevao-Foryoh-CV.pdf` and is displayed on the CV page with a download option.
 
 ## Content accuracy
-The portfolio content is based on the supplied curriculum vitae. No unverified employment, internships, project deployments, GitHub profile or social-media accounts have been added.
+The portfolio includes the supplied CV details, six certificate images, academic work and project information shared by the owner. No unprovided social-media or GitHub links have been invented.

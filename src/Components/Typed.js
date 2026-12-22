@@ -4,7 +4,7 @@ import Typewriter from 'typewriter-effect';
 const Typed = () => (
   <div className="TypeEffect">
     <Typewriter options={{
-      strings: ['Computer Science Student', 'Aspiring Software Developer', 'ICT Specialist', 'Web Designer'],
+      strings: ['Computer Science Student', 'Aspiring Software Developer', 'ICT Specialist', 'Web Designer', 'Aspiring Software Developer'],
       autoStart: true,
       loop: true,
       delay: 65,
